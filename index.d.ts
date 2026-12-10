@@ -1,0 +1,1 @@
+export class Cedapay { constructor(secretKey: string, opts?: { baseUrl?: string }); createPayment(params: Record<string, unknown>): Promise<{ id: string; [k: string]: unknown }>; getPayment(paymentId: string): Promise<Record<string, unknown>>; }
